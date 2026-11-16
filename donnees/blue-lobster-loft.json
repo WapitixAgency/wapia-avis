@@ -2,7 +2,7 @@
  "client": "blue-lobster-loft",
  "nom": "Blue Lobster Loft",
  "note": 4.8,
- "total": 175,
+ "total": 176,
  "lienFiche": "",
  "lienAvis": "",
  "sources": [
@@ -29,7 +29,7 @@
    "type": "booking",
    "libelle": "Saint-Malo - Booking.com",
    "note": 9.9,
-   "total": 22,
+   "total": 23,
    "lien": "https://www.booking.com/hotel/fr/le-loft-du-homard-bleu-a-saint-malo-intra-muros.fr.html",
    "lienAvis": "https://www.booking.com/hotel/fr/le-loft-du-homard-bleu-a-saint-malo-intra-muros.fr.html"
   },
@@ -67,14 +67,14 @@
  },
  "avis": [
   {
-   "id": "booking-saint-malo:dcbf9da0deb768bd",
-   "source": "booking-saint-malo",
-   "auteur": "Carlos",
+   "id": "booking-honfleur:7f13462ba61c0aa2",
+   "source": "booking-honfleur",
+   "auteur": "Claire",
    "note": 5,
-   "titre": "La route du rhum au départ de Saint-Malo",
-   "texte": "La décoration, l’emplacement, la literie.",
-   "reponse": "Thank you very much, Carlos, for your excellent rating…",
-   "date": "2026-10-29"
+   "titre": "Fabulous stay, really enjoyed",
+   "texte": "The location was fabulous , right in the middle of things without being noisy.\nBeautifully renovated but retaining the charm and character.",
+   "reponse": "",
+   "date": "2026-11-12"
   },
   {
    "id": "booking-honfleur:16fbf68bb994a0bd",
@@ -267,5 +267,5 @@
    "date": "2024-08-15"
   }
  ],
- "maj": "2026-11-09"
+ "maj": "2026-11-16"
 }

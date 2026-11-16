@@ -2,17 +2,17 @@
  "client": "la-factory",
  "nom": "La Factory",
  "note": 4.9,
- "total": 115,
- "lienFiche": "https://www.google.com/maps/place/La+Factory/@46.0384518,4.295323,17z/data=!3m1!4b1!4m6!3m5!1s0x47f473ecac155555:0x611b6a2fe4411177!8m2!3d46.0384518!4d4.295323!16s%2Fg%2F11hd6v_4sq?hl=fr&entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
- "lienAvis": "https://www.google.com/maps/place/La+Factory/@46.0384518,4.295323,17z/data=!3m1!4b1!4m6!3m5!1s0x47f473ecac155555:0x611b6a2fe4411177!8m2!3d46.0384518!4d4.295323!16s%2Fg%2F11hd6v_4sq?hl=fr&entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
+ "total": 116,
+ "lienFiche": "https://www.google.com/maps/place/La+Factory/@46.0384518,4.295323,17z/data=!3m1!4b1!4m6!3m5!1s0x47f473ecac155555:0x611b6a2fe4411177!8m2!3d46.0384518!4d4.295323!16s%2Fg%2F11hd6v_4sq?hl=fr&entry=ttu&g_ep=EgoyMDI2MTExMC4wIKXMDSoASAFQAw%3D%3D",
+ "lienAvis": "https://www.google.com/maps/place/La+Factory/@46.0384518,4.295323,17z/data=!3m1!4b1!4m6!3m5!1s0x47f473ecac155555:0x611b6a2fe4411177!8m2!3d46.0384518!4d4.295323!16s%2Fg%2F11hd6v_4sq?hl=fr&entry=ttu&g_ep=EgoyMDI2MTExMC4wIKXMDSoASAFQAw%3D%3D",
  "sources": [
   {
    "id": "google",
    "nom": "Google",
    "note": 4.9,
-   "total": 115,
-   "lien": "https://www.google.com/maps/place/La+Factory/@46.0384518,4.295323,17z/data=!3m1!4b1!4m6!3m5!1s0x47f473ecac155555:0x611b6a2fe4411177!8m2!3d46.0384518!4d4.295323!16s%2Fg%2F11hd6v_4sq?hl=fr&entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
-   "lienAvis": "https://www.google.com/maps/place/La+Factory/@46.0384518,4.295323,17z/data=!3m1!4b1!4m6!3m5!1s0x47f473ecac155555:0x611b6a2fe4411177!8m2!3d46.0384518!4d4.295323!16s%2Fg%2F11hd6v_4sq?hl=fr&entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D"
+   "total": 116,
+   "lien": "https://www.google.com/maps/place/La+Factory/@46.0384518,4.295323,17z/data=!3m1!4b1!4m6!3m5!1s0x47f473ecac155555:0x611b6a2fe4411177!8m2!3d46.0384518!4d4.295323!16s%2Fg%2F11hd6v_4sq?hl=fr&entry=ttu&g_ep=EgoyMDI2MTExMC4wIKXMDSoASAFQAw%3D%3D",
+   "lienAvis": "https://www.google.com/maps/place/La+Factory/@46.0384518,4.295323,17z/data=!3m1!4b1!4m6!3m5!1s0x47f473ecac155555:0x611b6a2fe4411177!8m2!3d46.0384518!4d4.295323!16s%2Fg%2F11hd6v_4sq?hl=fr&entry=ttu&g_ep=EgoyMDI2MTExMC4wIKXMDSoASAFQAw%3D%3D"
   }
  ],
  "affichage": {
@@ -182,16 +182,6 @@
    "date": "2026-01-05"
   },
   {
-   "id": "Ci9DQUlRQUNvZENodHljRjlvT2tOR09VVmtNMDVQY25wemJEUkNlbmQxVmt4MWFrRRAB",
-   "source": "google",
-   "auteur": "Christophe C.",
-   "note": 5,
-   "texte": "Très belle salle. Un lieu atypique et vraiment agréable et super fonctionnel.\nVous serez accueillis par une équipe énergique, vraiment professionnelle et à votre écoute ce qui est indispensable pour votre bien être le jour J.\nJe recommande ce lieu pour sa modernité et son professionnalisme de haut niveau.",
-   "reponse": "Merci mille fois pour ces mots. Et pour ce qui est de la modernité, on n'est pas près de s'arrêter ;-)",
-   "titre": "",
-   "date": "2025-11-05"
-  },
-  {
    "id": "ChZDSUhNMG9nS0VJQ0FnSUNyMGR2TlVBEAE",
    "source": "google",
    "auteur": "Tristan D.",
@@ -240,7 +230,17 @@
    "reponse": "Coucou. Merci beaucoup, votre commentaire met tellement bien en avant ce que nous avons toujours voulu pour le lieu et pour les célébrations de nos clients. Bravo à vous surtout pour votre engagement et pour votre mariage qui a été bien organisé. La Factory Team.",
    "titre": "",
    "date": "2026-11-07"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT21Ga2FYVXhSRE5SY1hKRFJHVndWVVJLUm1kMU9XYxAB",
+   "source": "google",
+   "auteur": "Bertucchi R.",
+   "note": 5,
+   "texte": "En cherchant un lieu pour notre mariage nous avions eu un coup de cœur sur la Factory sur internet. Nous avons visité et le soir même nous avons réservé la date ; coup de cœur confirmé.\nLe lieu est parfait, original, beau, moderne et chaleureux. Pour notre mariage d'automne nous n'aurions pas pu rêver mieux.\nLa salle de cérémonie est incroyablement belle et nous avons pu faire également notre vin d'honneur dedans avec plus de 120 invités sans se marcher dessus !\nLa salle de réception est superbe avec ses guirlandes sa hauteur sous plafond et son ambiance usine. Nous avons pu tout mettre en valeur avec les décorations proposées par le lieu directement; mention spéciale au néon LOVE XXL qui donne une touche lumineuse à la salle.\nLa partie gîte est également un super atout. Nous avons pu faire une soirée la veille du mariage avec 45 de nos amis et ils ont pu profites des chambres, dortoir jusqu'au dimanche. Tout est bien pensé et aménagé avec soin.\n\nGwenaëlle et Loïc sont adorables et à l'écoute. Disponibles que ce soit pour nous aider dans la taille des bougies à acheter ou pour nous aider à retrouver les oublis après le mariage, ils sont d'une gentillesse incroyable.\nNous leur avons également demandé de faire le brunch le lendemain et nos invités ont adorés: les pancakes frais et les muffins végétariens étaient entre tout le reste, excellents !! Un vrai plaisir pour finir le mariage.\n\nNous avons passé un weekend de mariage incroyable, du vendredi au dimanche !!\nUn seul regret, que ce soit déjà fini .\n\nMatilde & Loïc",
+   "reponse": "Et vous avez su sublimer le lieu, par vos aménagements / décorations mais aussi par la vie qu'il y a eu à l'intérieur. Félicitations encore à vous deux, et au plaisir de vous revoir chez nous pour d'autres occasions, pro ou perso. Merci mille fois. La Factory Team.",
+   "titre": "",
+   "date": "2026-11-16"
   }
  ],
- "maj": "2026-11-09"
+ "maj": "2026-11-16"
 }
