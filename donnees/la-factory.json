@@ -2,17 +2,17 @@
  "client": "la-factory",
  "nom": "La Factory",
  "note": 4.9,
- "total": 116,
- "lienFiche": "https://www.google.com/maps/place/La+Factory/@46.0384518,4.295323,17z/data=!3m1!4b1!4m6!3m5!1s0x47f473ecac155555:0x611b6a2fe4411177!8m2!3d46.0384518!4d4.295323!16s%2Fg%2F11hd6v_4sq?hl=fr&entry=ttu&g_ep=EgoyMDI2MTExMC4wIKXMDSoASAFQAw%3D%3D",
- "lienAvis": "https://www.google.com/maps/place/La+Factory/@46.0384518,4.295323,17z/data=!3m1!4b1!4m6!3m5!1s0x47f473ecac155555:0x611b6a2fe4411177!8m2!3d46.0384518!4d4.295323!16s%2Fg%2F11hd6v_4sq?hl=fr&entry=ttu&g_ep=EgoyMDI2MTExMC4wIKXMDSoASAFQAw%3D%3D",
+ "total": 117,
+ "lienFiche": "https://www.google.com/maps/place/La+Factory/@46.0384518,4.295323,17z/data=!3m1!4b1!4m6!3m5!1s0x47f473ecac155555:0x611b6a2fe4411177!8m2!3d46.0384518!4d4.295323!16s%2Fg%2F11hd6v_4sq?hl=fr&entry=ttu&g_ep=EgoyMDI2MTExNS4wIKXMDSoASAFQAw%3D%3D",
+ "lienAvis": "https://www.google.com/maps/place/La+Factory/@46.0384518,4.295323,17z/data=!3m1!4b1!4m6!3m5!1s0x47f473ecac155555:0x611b6a2fe4411177!8m2!3d46.0384518!4d4.295323!16s%2Fg%2F11hd6v_4sq?hl=fr&entry=ttu&g_ep=EgoyMDI2MTExNS4wIKXMDSoASAFQAw%3D%3D",
  "sources": [
   {
    "id": "google",
    "nom": "Google",
    "note": 4.9,
-   "total": 116,
-   "lien": "https://www.google.com/maps/place/La+Factory/@46.0384518,4.295323,17z/data=!3m1!4b1!4m6!3m5!1s0x47f473ecac155555:0x611b6a2fe4411177!8m2!3d46.0384518!4d4.295323!16s%2Fg%2F11hd6v_4sq?hl=fr&entry=ttu&g_ep=EgoyMDI2MTExMC4wIKXMDSoASAFQAw%3D%3D",
-   "lienAvis": "https://www.google.com/maps/place/La+Factory/@46.0384518,4.295323,17z/data=!3m1!4b1!4m6!3m5!1s0x47f473ecac155555:0x611b6a2fe4411177!8m2!3d46.0384518!4d4.295323!16s%2Fg%2F11hd6v_4sq?hl=fr&entry=ttu&g_ep=EgoyMDI2MTExMC4wIKXMDSoASAFQAw%3D%3D"
+   "total": 117,
+   "lien": "https://www.google.com/maps/place/La+Factory/@46.0384518,4.295323,17z/data=!3m1!4b1!4m6!3m5!1s0x47f473ecac155555:0x611b6a2fe4411177!8m2!3d46.0384518!4d4.295323!16s%2Fg%2F11hd6v_4sq?hl=fr&entry=ttu&g_ep=EgoyMDI2MTExNS4wIKXMDSoASAFQAw%3D%3D",
+   "lienAvis": "https://www.google.com/maps/place/La+Factory/@46.0384518,4.295323,17z/data=!3m1!4b1!4m6!3m5!1s0x47f473ecac155555:0x611b6a2fe4411177!8m2!3d46.0384518!4d4.295323!16s%2Fg%2F11hd6v_4sq?hl=fr&entry=ttu&g_ep=EgoyMDI2MTExNS4wIKXMDSoASAFQAw%3D%3D"
   }
  ],
  "affichage": {
@@ -222,16 +222,6 @@
    "date": "2023-11-06"
   },
   {
-   "id": "Ci9DQUlRQUNvZENodHljRjlvT2psWmVESk1ZVjlOYTAxU2VFNDJjalU0WVhCdFpYYxAB",
-   "source": "google",
-   "auteur": "Erin P.",
-   "note": 5,
-   "texte": "Nous avons célébré notre mariage à La Factory et tout a été absolument parfait. Un immense merci à l'équipe : disponible et pleine de bons conseils, ce qui nous a permis de rendre cette journée incroyable !\n\nLe lieu est magnifique et fonctionnel, tout est prévu pour rendre le mariage agréable autant pour les mariés que pour leurs invités.\nTous les espaces sont bien pensés : la salle pour la cérémonie, la grande salle du repas, la cour pour le vin d'honneur, les gîtes pour accueillir nos invités, le tout dans une décoration superbe qui crée une ambiance chaleureuse !\nLes couchages sur place sont un vrai plus : ils nous ont permis de vivre de vrais moments conviviaux avec nos proches dès la veille du mariage et de prolonger la fête jusqu'au brunch du dimanche autour de la piscine !\nNous recommandons vivement La Factory, et nos invités aussi, car nous avons eu plein de retours positifs de leur part !\nMerci d'avoir rendu notre mariage inoubliable 🥰",
-   "reponse": "Coucou. Merci beaucoup, votre commentaire met tellement bien en avant ce que nous avons toujours voulu pour le lieu et pour les célébrations de nos clients. Bravo à vous surtout pour votre engagement et pour votre mariage qui a été bien organisé. La Factory Team.",
-   "titre": "",
-   "date": "2026-11-07"
-  },
-  {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT21Ga2FYVXhSRE5SY1hKRFJHVndWVVJLUm1kMU9XYxAB",
    "source": "google",
    "auteur": "Bertucchi R.",
@@ -240,7 +230,17 @@
    "reponse": "Et vous avez su sublimer le lieu, par vos aménagements / décorations mais aussi par la vie qu'il y a eu à l'intérieur. Félicitations encore à vous deux, et au plaisir de vous revoir chez nous pour d'autres occasions, pro ou perso. Merci mille fois. La Factory Team.",
    "titre": "",
    "date": "2026-11-16"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT201T1R6bDZVemx3VkdvMU5uTnZlblZ5VGsxQ1RHYxAB",
+   "source": "google",
+   "auteur": "Chloe F.",
+   "note": 5,
+   "texte": "Après un coup de coeur au visionnage des photos de La Factory sur leur site...celui-ci s'est confirmé dès la première visite !\nA lui seul le lieu est porteur d'histoire, d'émotions, de chaleur, de caractère et d'authenticité. Ses propriétaires, Gwenaëlle et son mari en sont le reflet ! Ils ont réussi à faire de ce domaine un véritable lieu de vie, où l'on se sent rapidement chez soi et que l'on arrive à s'approprier aisément.\nUne superficie incroyable, la possibilité de loger une partie des invités sur place et le gros plus en période estivale...la piscine ! Tout est aménagé avec soins, pensé pour le confort des hôtes.\nGwenaëlle est réactive, patiente et rassurante (encore merci !!). Elle nous a accompagné durant toute la préparation, soulevant parfois (souvent) des questions auxquelles nous n'aurions pas pensé, ce qui nous a permis d'arriver sereins le jour J.\nEn dehors du lieu et de ses propriétaires, un large catalogue de prestations est proposée (déco, babysitting...) ainsi que des listes de prestataires conseillés mais non imposés, nous permettant de créer le mariage de nos rêves sans conditions aucune.\nBref le lieu de mariage idéal où nous vous souhaitons de créer à votre tour de merveilleux souvenirs !",
+   "reponse": "Merci Chloé, vos mots nous touchent. Vous avez eu un merveilleux mariage qui vous ressemble et on est très heureux d'y avoir contribué! On vous souhaite à tous une vie remplie d'amour...",
+   "titre": "",
+   "date": "2026-11-17"
   }
  ],
- "maj": "2026-11-16"
+ "maj": "2026-11-18"
 }
