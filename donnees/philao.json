@@ -2,17 +2,17 @@
  "client": "philao",
  "nom": "Philao Boat Cruise",
  "note": 5,
- "total": 61,
- "lienFiche": "https://www.google.com/maps/place/Philao+boat+cruise/@-20.432462,57.7265667,16z/data=!3m1!4b1!4m6!3m5!1s0x217c8b52039f6a49:0xe5460fad416d0942!8m2!3d-20.432462!4d57.7265667!16s%2Fg%2F11s3vr2y5t?hl=fr&entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
- "lienAvis": "https://www.google.com/maps/place/Philao+boat+cruise/@-20.432462,57.7265667,16z/data=!3m1!4b1!4m6!3m5!1s0x217c8b52039f6a49:0xe5460fad416d0942!8m2!3d-20.432462!4d57.7265667!16s%2Fg%2F11s3vr2y5t?hl=fr&entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
+ "total": 65,
+ "lienFiche": "https://www.google.com/maps/place/Philao+boat+cruise/@-20.432462,57.7265667,16z/data=!3m1!4b1!4m6!3m5!1s0x217c8b52039f6a49:0xe5460fad416d0942!8m2!3d-20.432462!4d57.7265667!16s%2Fg%2F11s3vr2y5t?hl=fr&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
+ "lienAvis": "https://www.google.com/maps/place/Philao+boat+cruise/@-20.432462,57.7265667,16z/data=!3m1!4b1!4m6!3m5!1s0x217c8b52039f6a49:0xe5460fad416d0942!8m2!3d-20.432462!4d57.7265667!16s%2Fg%2F11s3vr2y5t?hl=fr&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
  "sources": [
   {
    "id": "google",
    "nom": "Google",
    "note": 5,
-   "total": 61,
-   "lien": "https://www.google.com/maps/place/Philao+boat+cruise/@-20.432462,57.7265667,16z/data=!3m1!4b1!4m6!3m5!1s0x217c8b52039f6a49:0xe5460fad416d0942!8m2!3d-20.432462!4d57.7265667!16s%2Fg%2F11s3vr2y5t?hl=fr&entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
-   "lienAvis": "https://www.google.com/maps/place/Philao+boat+cruise/@-20.432462,57.7265667,16z/data=!3m1!4b1!4m6!3m5!1s0x217c8b52039f6a49:0xe5460fad416d0942!8m2!3d-20.432462!4d57.7265667!16s%2Fg%2F11s3vr2y5t?hl=fr&entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D"
+   "total": 65,
+   "lien": "https://www.google.com/maps/place/Philao+boat+cruise/@-20.432462,57.7265667,16z/data=!3m1!4b1!4m6!3m5!1s0x217c8b52039f6a49:0xe5460fad416d0942!8m2!3d-20.432462!4d57.7265667!16s%2Fg%2F11s3vr2y5t?hl=fr&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
+   "lienAvis": "https://www.google.com/maps/place/Philao+boat+cruise/@-20.432462,57.7265667,16z/data=!3m1!4b1!4m6!3m5!1s0x217c8b52039f6a49:0xe5460fad416d0942!8m2!3d-20.432462!4d57.7265667!16s%2Fg%2F11s3vr2y5t?hl=fr&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D"
   }
  ],
  "affichage": {
@@ -94,16 +94,6 @@
    "reponse": "Réponse du propriétaire il y a 10 mois\nCher H,\n\nCe fut un plaisir de vous accueillir à bord. Merci beaucoup pour votre commentaire, qui nous sera très utile 🌸 Nous espérons vous revoir un jour à l'île Maurice et surtout à bord de l'Island Spirit. Nous vous souhaitons d'excellentes fêtes de fin d'année et un bon retour chez vous.\nTraduit par Google ・ Voir l'original (anglais)",
    "titre": "",
    "date": "2026-01-04"
-  },
-  {
-   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xSemJtWlBiV1pYWjB4RVlYUnNlV1pDY25CT1prRRAB",
-   "source": "google",
-   "auteur": "Déborah F.",
-   "note": 5,
-   "texte": "Une croisière juste géniale !! L'équipage était super sympa, attentionnée, expliquait chaque étape et chaque ime visitée. Nous avons passé une journée parfaite grâce à l'équipage",
-   "reponse": "Réponse du propriétaire il y a un an\nUn grand merci de nous avoir choisi 🤗. Nous sommes heureux d'avoir partagé cette journee avec vous et que vous l'ayez appréciée. Bonne continuation a vous et espérons vous recevoir de nouveau a bord 😎 …",
-   "titre": "",
-   "date": "2025-11-04"
   },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT2toV1RHNVdSalp4YkUxWWFVOTZPREZ5WlhaQmFtYxAB",
@@ -224,7 +214,17 @@
    "reponse": "Un grand merci pour votre super retour ! 😊 Nous sommes ravis que vous ayez passé une journée exceptionnelle en notre compagnie et que vous ayez apprécié les paysages, l’ambiance et les petites attentions de notre équipage.\n\nPascal, Miguel et Enzo seront particulièrement heureux de lire votre message ! Quant à Enzo, nous ne manquerons pas de lui transmettre qu’il a parfaitement assuré sa mission côté punch ! 😂🍹\nAu plaisir de vous retrouver à bord pour une prochaine escapade en mer à Maurice dans le futur! 🌴☀️",
    "titre": "",
    "date": "2026-11-06"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2t0UFRWZDVTRlUyV0hCTmRITnNOM05NVldKS2JXYxAB",
+   "source": "google",
+   "auteur": "Guillaume H.",
+   "note": 5,
+   "texte": "Une journée magnifique entre snorkeling au milieu des poissons, baignade et îles dont l'île aux Cerfs.\nUn équipage au top avec 3 jeunes super sympa au petit soin pour nous et bravo au cuisto qui nous a régalé avec son barbecue à bord.\nA recommander et à faire !!!\nPrévoir masque tuba et palmes pour profiter de tous ces magnifiques poissons !!!",
+   "reponse": "Un grand merci pour ce très bel avis ! 😊 Nous sommes heureux que vous ayez apprécié cette journée en mer et que notre équipage ait contribué à rendre votre expérience si agréable. Vos compliments leur feront très plaisir ! \nLe materiel de snorkelling est prevu a bord, mais oui, chacun peut amener ses propres equipements 👌.\nAu plaisir de vous retrouver à bord dans le futur pour une nouvelle aventure à Maurice ! 🌴☀️",
+   "titre": "",
+   "date": "2026-11-24"
   }
  ],
- "maj": "2026-11-06"
+ "maj": "2026-11-27"
 }

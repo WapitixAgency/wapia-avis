@@ -2,17 +2,17 @@
  "client": "gerycorpo",
  "nom": "Gery Corporation",
  "note": 4.8,
- "total": 41,
- "lienFiche": "https://www.google.com/maps/place/Gery+Corporation+-+Chemisage+de+canalisation/@30.6959409,-49.8171262,3z/data=!3m1!4b1!4m6!3m5!1s0x47e60ba969c28cb5:0x3471bf7d17751805!8m2!3d30.6959409!4d-49.8171262!16s%2Fg%2F11r3ndw38w?hl=fr&entry=ttu&g_ep=EgoyMDI2MTEwMS4wIKXMDSoASAFQAw%3D%3D",
- "lienAvis": "https://www.google.com/maps/place/Gery+Corporation+-+Chemisage+de+canalisation/@30.6959409,-49.8171262,3z/data=!3m1!4b1!4m6!3m5!1s0x47e60ba969c28cb5:0x3471bf7d17751805!8m2!3d30.6959409!4d-49.8171262!16s%2Fg%2F11r3ndw38w?hl=fr&entry=ttu&g_ep=EgoyMDI2MTEwMS4wIKXMDSoASAFQAw%3D%3D",
+ "total": 45,
+ "lienFiche": "https://www.google.com/maps/place/Gery+Corporation+-+Chemisage+de+canalisation/@30.6959409,-49.8171262,3z/data=!3m1!4b1!4m6!3m5!1s0x47e60ba969c28cb5:0x3471bf7d17751805!8m2!3d30.6959409!4d-49.8171262!16s%2Fg%2F11r3ndw38w?hl=fr&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
+ "lienAvis": "https://www.google.com/maps/place/Gery+Corporation+-+Chemisage+de+canalisation/@30.6959409,-49.8171262,3z/data=!3m1!4b1!4m6!3m5!1s0x47e60ba969c28cb5:0x3471bf7d17751805!8m2!3d30.6959409!4d-49.8171262!16s%2Fg%2F11r3ndw38w?hl=fr&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
  "sources": [
   {
    "id": "google",
    "nom": "Google",
    "note": 4.8,
-   "total": 41,
-   "lien": "https://www.google.com/maps/place/Gery+Corporation+-+Chemisage+de+canalisation/@30.6959409,-49.8171262,3z/data=!3m1!4b1!4m6!3m5!1s0x47e60ba969c28cb5:0x3471bf7d17751805!8m2!3d30.6959409!4d-49.8171262!16s%2Fg%2F11r3ndw38w?hl=fr&entry=ttu&g_ep=EgoyMDI2MTEwMS4wIKXMDSoASAFQAw%3D%3D",
-   "lienAvis": "https://www.google.com/maps/place/Gery+Corporation+-+Chemisage+de+canalisation/@30.6959409,-49.8171262,3z/data=!3m1!4b1!4m6!3m5!1s0x47e60ba969c28cb5:0x3471bf7d17751805!8m2!3d30.6959409!4d-49.8171262!16s%2Fg%2F11r3ndw38w?hl=fr&entry=ttu&g_ep=EgoyMDI2MTEwMS4wIKXMDSoASAFQAw%3D%3D"
+   "total": 45,
+   "lien": "https://www.google.com/maps/place/Gery+Corporation+-+Chemisage+de+canalisation/@30.6959409,-49.8171262,3z/data=!3m1!4b1!4m6!3m5!1s0x47e60ba969c28cb5:0x3471bf7d17751805!8m2!3d30.6959409!4d-49.8171262!16s%2Fg%2F11r3ndw38w?hl=fr&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
+   "lienAvis": "https://www.google.com/maps/place/Gery+Corporation+-+Chemisage+de+canalisation/@30.6959409,-49.8171262,3z/data=!3m1!4b1!4m6!3m5!1s0x47e60ba969c28cb5:0x3471bf7d17751805!8m2!3d30.6959409!4d-49.8171262!16s%2Fg%2F11r3ndw38w?hl=fr&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D"
   }
  ],
  "affichage": {
@@ -204,16 +204,6 @@
    "date": "2024-11-04"
   },
   {
-   "id": "ChdDSUhNMG9nS0VJQ0FnSUNac3F2YS1nRRAB",
-   "source": "google",
-   "auteur": "Brice D.",
-   "note": 5,
-   "texte": "Équipe souriante et très professionnelle.\n\nLes canalisations de mon atelier sont refaites à neuf !\n\nLes explications avant et pendant le chantier ont été claires. Je recommande.",
-   "reponse": "",
-   "titre": "",
-   "date": "2023-11-05"
-  },
-  {
    "id": "ChZDSUhNMG9nS0VJQ0FnSUNaOUtfcUlBEAE",
    "source": "google",
    "auteur": "Etienne J.",
@@ -232,7 +222,17 @@
    "reponse": "Réponse du propriétaire il y a 3 ans\nMerci Mr Goigoux pour ce message qui sera transmis à nos équipes.\nBelle continuation à vous.",
    "titre": "",
    "date": "2023-11-05"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2tGcmJtVjZWVEZyUjJkeVpERjVPR3B2VGtrNGMxRRAB",
+   "source": "google",
+   "auteur": "Thierry R.",
+   "note": 5,
+   "texte": "L'entreprise GERY est intervenue aujourd'hui sur une canalisation compliquée sous pente de toit externe à l'habitation.\nL'accueil de la responsable des planning a été excellent pour chaque étape de la prestation.\nLe diagnostique scan caméra initial de faisabilité a été très précis et beaucoup plus détaillé que par les intervenants précédents.\nL'opération de chemisage s'est déroulée parfaitement sur le plan opérationnel. . Arnaud et son Equipe ont été parfaits tant côté technique qu'au niveau rigueur et gentillesse.\nEntreprise et techniciens au TOP à recommander\nMerci à GERY et aux intervenants.\nThierry Raguenet",
+   "reponse": "",
+   "titre": "",
+   "date": "2026-11-27"
   }
  ],
- "maj": "2026-11-05"
+ "maj": "2026-11-27"
 }

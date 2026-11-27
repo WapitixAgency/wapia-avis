@@ -2,17 +2,17 @@
  "client": "gambas-royale",
  "nom": "Gambas Royale",
  "note": 4.3,
- "total": 1427,
- "lienFiche": "https://www.google.com/maps/place/Gambas+Royale/@47.0843741,-1.7999615,7z/data=!4m10!1m2!2m1!1sGambas+Royale!3m6!1s0x47fa964398900001:0xa045f02fcf9bdf0!8m2!3d47.0843741!4d2.4187885!15sCg1HYW1iYXMgUm95YWxlWg8iDWdhbWJhcyByb3lhbGWSARFidWZmZXRfcmVzdGF1cmFudJoBJENoZERTVWhOTUc5blMwVkpRMEZuU1VOdWVFeEhUMnQzUlJBQuABAPoBBAg8EEk!16s%2Fg%2F11j8ln2lwn?hl=fr&entry=ttu&g_ep=EgoyMDI2MTExMC4wIKXMDSoASAFQAw%3D%3D",
- "lienAvis": "https://www.google.com/maps/place/Gambas+Royale/@47.0843741,-1.7999615,7z/data=!4m10!1m2!2m1!1sGambas+Royale!3m6!1s0x47fa964398900001:0xa045f02fcf9bdf0!8m2!3d47.0843741!4d2.4187885!15sCg1HYW1iYXMgUm95YWxlWg8iDWdhbWJhcyByb3lhbGWSARFidWZmZXRfcmVzdGF1cmFudJoBJENoZERTVWhOTUc5blMwVkpRMEZuU1VOdWVFeEhUMnQzUlJBQuABAPoBBAg8EEk!16s%2Fg%2F11j8ln2lwn?hl=fr&entry=ttu&g_ep=EgoyMDI2MTExMC4wIKXMDSoASAFQAw%3D%3D",
+ "total": 1439,
+ "lienFiche": "https://www.google.com/maps/place/Gambas+Royale/@47.0843741,-1.7999615,7z/data=!4m10!1m2!2m1!1sGambas+Royale!3m6!1s0x47fa964398900001:0xa045f02fcf9bdf0!8m2!3d47.0843741!4d2.4187885!15sCg1HYW1iYXMgUm95YWxlWg8iDWdhbWJhcyByb3lhbGWSARFidWZmZXRfcmVzdGF1cmFudJoBJENoZERTVWhOTUc5blMwVkpRMEZuU1VOdWVFeEhUMnQzUlJBQuABAPoBBAg8EEk!16s%2Fg%2F11j8ln2lwn?hl=fr&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
+ "lienAvis": "https://www.google.com/maps/place/Gambas+Royale/@47.0843741,-1.7999615,7z/data=!4m10!1m2!2m1!1sGambas+Royale!3m6!1s0x47fa964398900001:0xa045f02fcf9bdf0!8m2!3d47.0843741!4d2.4187885!15sCg1HYW1iYXMgUm95YWxlWg8iDWdhbWJhcyByb3lhbGWSARFidWZmZXRfcmVzdGF1cmFudJoBJENoZERTVWhOTUc5blMwVkpRMEZuU1VOdWVFeEhUMnQzUlJBQuABAPoBBAg8EEk!16s%2Fg%2F11j8ln2lwn?hl=fr&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
  "sources": [
   {
    "id": "google",
    "nom": "Google",
    "note": 4.3,
-   "total": 1427,
-   "lien": "https://www.google.com/maps/place/Gambas+Royale/@47.0843741,-1.7999615,7z/data=!4m10!1m2!2m1!1sGambas+Royale!3m6!1s0x47fa964398900001:0xa045f02fcf9bdf0!8m2!3d47.0843741!4d2.4187885!15sCg1HYW1iYXMgUm95YWxlWg8iDWdhbWJhcyByb3lhbGWSARFidWZmZXRfcmVzdGF1cmFudJoBJENoZERTVWhOTUc5blMwVkpRMEZuU1VOdWVFeEhUMnQzUlJBQuABAPoBBAg8EEk!16s%2Fg%2F11j8ln2lwn?hl=fr&entry=ttu&g_ep=EgoyMDI2MTExMC4wIKXMDSoASAFQAw%3D%3D",
-   "lienAvis": "https://www.google.com/maps/place/Gambas+Royale/@47.0843741,-1.7999615,7z/data=!4m10!1m2!2m1!1sGambas+Royale!3m6!1s0x47fa964398900001:0xa045f02fcf9bdf0!8m2!3d47.0843741!4d2.4187885!15sCg1HYW1iYXMgUm95YWxlWg8iDWdhbWJhcyByb3lhbGWSARFidWZmZXRfcmVzdGF1cmFudJoBJENoZERTVWhOTUc5blMwVkpRMEZuU1VOdWVFeEhUMnQzUlJBQuABAPoBBAg8EEk!16s%2Fg%2F11j8ln2lwn?hl=fr&entry=ttu&g_ep=EgoyMDI2MTExMC4wIKXMDSoASAFQAw%3D%3D"
+   "total": 1439,
+   "lien": "https://www.google.com/maps/place/Gambas+Royale/@47.0843741,-1.7999615,7z/data=!4m10!1m2!2m1!1sGambas+Royale!3m6!1s0x47fa964398900001:0xa045f02fcf9bdf0!8m2!3d47.0843741!4d2.4187885!15sCg1HYW1iYXMgUm95YWxlWg8iDWdhbWJhcyByb3lhbGWSARFidWZmZXRfcmVzdGF1cmFudJoBJENoZERTVWhOTUc5blMwVkpRMEZuU1VOdWVFeEhUMnQzUlJBQuABAPoBBAg8EEk!16s%2Fg%2F11j8ln2lwn?hl=fr&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
+   "lienAvis": "https://www.google.com/maps/place/Gambas+Royale/@47.0843741,-1.7999615,7z/data=!4m10!1m2!2m1!1sGambas+Royale!3m6!1s0x47fa964398900001:0xa045f02fcf9bdf0!8m2!3d47.0843741!4d2.4187885!15sCg1HYW1iYXMgUm95YWxlWg8iDWdhbWJhcyByb3lhbGWSARFidWZmZXRfcmVzdGF1cmFudJoBJENoZERTVWhOTUc5blMwVkpRMEZuU1VOdWVFeEhUMnQzUlJBQuABAPoBBAg8EEk!16s%2Fg%2F11j8ln2lwn?hl=fr&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D"
   }
  ],
  "affichage": {
@@ -57,16 +57,6 @@
    "auteur": "Samia N.",
    "note": 5,
    "texte": "Encore un superbe repas au gambas Royal aujourd'hui comme d'habitude les produits sont frais les fruits de mer sont d'une fraîcheur incroyable les patrons savent se renouveler et faire en sorte que le client puisse trouver son bonheur …",
-   "reponse": "",
-   "titre": "",
-   "date": "2026-09-04"
-  },
-  {
-   "id": "Ci9DQUlRQUNvZENodHljRjlvT25sV1NqRXdiVEJUYUZCbk0wcFRNbFpNUWtWTlQyYxAB",
-   "source": "google",
-   "auteur": "Amandine P.",
-   "note": 5,
-   "texte": "Le meilleur restaurant a volonté de bourges .  Cuisine gouteuse . Personnel au petit soin et a l'ecoute de ses clients . Je recommande a 100%",
    "reponse": "",
    "titre": "",
    "date": "2026-09-04"
@@ -230,7 +220,17 @@
    "reponse": "",
    "titre": "",
    "date": "2024-11-04"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25SVGExTklOR0puU0ZGbVRraDBiMjlUVEhSdldHYxAB",
+   "source": "google",
+   "auteur": "Corinne P.",
+   "note": 5,
+   "texte": "Tout est parfait... nous sommes très souvent sur la route en déplacement et c'est un des meilleurs buffets asiatiques à volonté oû nous sommes allés... la qualité et la quantité et la fraîcheur des produits... Rien à redire ! Et de surcroît un très bon accueil. Merci !",
+   "reponse": "",
+   "titre": "",
+   "date": "2026-11-23"
   }
  ],
- "maj": "2026-11-16"
+ "maj": "2026-11-27"
 }
