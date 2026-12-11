@@ -2,7 +2,7 @@
  "client": "wapia",
  "nom": "Wapia",
  "note": 4.9,
- "total": 39,
+ "total": 40,
  "lienFiche": "https://maps.google.com/maps?cid=18288557531355488247",
  "lienAvis": "https://search.google.com/local/writereview?placeid=ChIJIXm7G7Xr9EcR9x-9hi0Czv0",
  "sources": [
@@ -10,7 +10,7 @@
    "id": "google",
    "nom": "Google",
    "note": 4.9,
-   "total": 39,
+   "total": 40,
    "lien": "https://maps.google.com/maps?cid=18288557531355488247",
    "lienAvis": "https://search.google.com/local/writereview?placeid=ChIJIXm7G7Xr9EcR9x-9hi0Czv0"
   }
@@ -23,6 +23,16 @@
   "texteBouton": "Laisser un avis"
  },
  "avis": [
+  {
+   "id": "AbFvOqkGVQExrb9OxR8y481fjQxdPkKghd-xmAq-Gse2MqyEELCLq2478-T2Ak7x1rTYQJVDXqPJWw",
+   "source": "google",
+   "auteur": "Denis R.",
+   "note": 5,
+   "texte": "Efficace, à l’écoute, rapide… Je n’ai que des compliments à faire et je vous le conseille vivement si vous avez besoin de refaire votre site Internet comme moi !\nJ’ai refait entièrement mon site Internet et tout a été fait de façon fluide, professionnel avec un prix tout à fait raisonnable ! Je sais déjà que si j’ai un autre projet, je le contacterai à nouveau.",
+   "reponse": "",
+   "titre": "",
+   "date": "2026-12-09"
+  },
   {
    "id": "AbFvOqk1ags8nDTR4cOaxQFF8xSlmBf01TlTVZFGz-vqK8Yup9ADAmWFPRShtqxLQ1nKmYi_9dCIDw",
    "source": "google",
@@ -39,7 +49,7 @@
    "auteur": "Jonathan D.",
    "note": 5,
    "texte": "Un grand merci à Jules pour la refonte de mon site et son accompagnement.\nJules s’est montré ultra disponible, à l’écoute, et toujours force de proposition. Il a su trouver des solutions créatives et efficaces pour que le site soit non seulement fonctionnel, mais aussi vraiment magnifique.\nJ’ai particulièrement apprécié sa pédagogie : tout est clair, fluide, et on se sent bien accompagné à chaque étape.\nJe recommande Jules les yeux fermés à toute personne qui cherche un professionnel sérieux, réactif et talentueux.",
-   "reponse": "Merci beaucoup Jonathan pour ton message, ça fait vraiment chaud au cœur 🙏\nJe suis ravi que la refonte t’ait plu et que tu aies apprécié l’accompagnement autant sur le fond que sur la forme.\nC’était un vrai plaisir de bosser sur ton projet et de trouver ensemble les meilleures solutions pour ton site.\n\nMerci encore pour ta confiance, et au plaisir de continuer à collaborer sur la suite 🚀\n\n— Jules, Wapitix 🦌",
+   "reponse": "Merci beaucoup Jonathan pour ton message, ça fait vraiment chaud au cœur 🙏\nJe suis ravi que la refonte t’ait plu et que tu aies apprécié l’accompagnement autant sur le fond que sur la forme.\nC’était un vrai plaisir de bosser sur ton projet et de trouver ensemble les meilleures solutions pour ton site.\n\nMerci encore pour ta confiance, et au plaisir de continuer à collaborer sur la suite 🚀\n\n— Jules, Wapia 🦌",
    "titre": "",
    "date": "2025-10-07"
   },
@@ -59,7 +69,7 @@
    "auteur": "Clotilde H.",
    "note": 5,
    "texte": "Nous faisons appel à Jules depuis plusieurs années pour la création et la gestion de différents sites internet sur Wix.\n\nC’est un plaisir de travailler avec Jules. Pour chacune de nos demandes, il est à l’écoute de nos besoins et se montre très disponible et réactif. Les solutions qu’il nous propose correspondent toujours à nos attentes. Son travail est sérieux et rigoureux.\n\nQuand nos besoins évoluent, il sait s’adapter facilement et nous conseiller pour faire évoluer nos sites, en respectant des délais souvent courts !\n\nIl prend également le temps de nous expliquer les solutions mises en place et leur fonctionnement pour que nous puissions être autonomes dans la mise à jour et les petites évolutions de nos sites.\n\nUn grand merci à Jules et Romane, équipe vraiment au top !\n\nJe recommande vivement !",
-   "reponse": "Merci beaucoup Clotilde pour ton message et ta fidélité au fil des années.\nC’est toujours un vrai plaisir de collaborer avec toi et ton équipe, au top à chaque projet !\nJe suis ravi que nos échanges et les solutions mises en place sur Wix Studio répondent à vos besoins et fassent évoluer vos sites dans la bonne direction.\nMerci encore pour ta confiance et ta réactivité.\n\n— Jules, Wapitix 🦌",
+   "reponse": "Merci beaucoup Clotilde pour ton message et ta fidélité au fil des années.\nC’est toujours un vrai plaisir de collaborer avec toi et ton équipe, au top à chaque projet !\nJe suis ravi que nos échanges et les solutions mises en place sur Wix Studio répondent à vos besoins et fassent évoluer vos sites dans la bonne direction.\nMerci encore pour ta confiance et ta réactivité.\n\n— Jules, Wapia 🦌",
    "titre": "",
    "date": "2025-10-13"
   },
@@ -69,7 +79,7 @@
    "auteur": "Manon F.",
    "note": 5,
    "texte": "Un immense merci à Jules, qui nous accompagne depuis bientôt deux ans sur nos projets web ! Toujours réactif, disponible et de bon conseil, il sait s’adapter à toutes nos demandes, même les plus urgentes. Son expertise et sa bienveillance font toute la différence. On ne peut que recommander ses services — les yeux fermés !\n\nL'équipe OC SPORT OUTDOOR",
-   "reponse": "Merci beaucoup pour ton retour ! \nC’est toujours un vrai plaisir de collaborer sur tes projets. Ton enthousiasme, ta gentillesse et ta confiance rendent chaque mission toujours plus agréable. \nMerci pour cette belle collaboration ! \n\n— Jules, Wapitix 🦌",
+   "reponse": "Merci beaucoup pour ton retour ! \nC’est toujours un vrai plaisir de collaborer sur tes projets. Ton enthousiasme, ta gentillesse et ta confiance rendent chaque mission toujours plus agréable. \nMerci pour cette belle collaboration ! \n\n— Jules, Wapia 🦌",
    "titre": "",
    "date": "2025-10-14"
   },
@@ -79,7 +89,7 @@
    "auteur": "Itai D.",
    "note": 5,
    "texte": "Très bonne expérience. J’ai travaillé avec Hakim Larbes pour la création de mon site web, et son accompagnement a été irréprochable du début à la fin. Il a toujours été très attentif à mes besoins, réactif dans ses réponses et particulièrement agréable dans les échanges. Son professionnalisme, sa disponibilité et son attitude positive ont grandement contribué à la réussite du projet. Un grand bravo et merci ! Itaï Daniel.",
-   "reponse": "Merci Itaï 🙏\n\nCes mots font vraiment chaud au cœur. Accompagner un artiste de votre envergure, c'était une belle (et grosse) responsabilité.\n\nJ'ai pris ça très au sérieux et je suis heureux que ça se soit ressenti. J'espère que votre musique se diffusera à travers le monde et que votre site sera le vaisseau qui la portera jusqu'à ceux qui ne vous connaissent pas encore.\n\nAu plaisir d'échanger à nouveau !\nHakim de Wapitix 🦌",
+   "reponse": "Merci Itaï 🙏\n\nCes mots font vraiment chaud au cœur. Accompagner un artiste de votre envergure, c'était une belle (et grosse) responsabilité.\n\nJ'ai pris ça très au sérieux et je suis heureux que ça se soit ressenti. J'espère que votre musique se diffusera à travers le monde et que votre site sera le vaisseau qui la portera jusqu'à ceux qui ne vous connaissent pas encore.\n\nAu plaisir d'échanger à nouveau !\nHakim de Wapia 🦌",
    "titre": "",
    "date": "2026-06-11"
   },
@@ -119,7 +129,7 @@
    "auteur": "Ecole Présence C.P",
    "note": 5,
    "texte": "J'ai eu un premier contact avec Jules qui a tout de suite ciblé mes besoins et m'a donné une vision globale comment améliorer le site avec un plan et acitons à réaliser. Suite à d'autres contacts avec plusieurs entreprises dans le SEO, j'ai recontacté Jules, qui a été le plus pertinent dans son approche.\nJ'ai ensuite été mise en relation avec sa collaboratrice Romane. Au début, un peu inquiète car j'avais vraiment accroché avec Jules. Et en fait, il s'avère que l'expertise et le savoir faire est partagé !\nJe suis donc très heureuse! Car après avoir été accompagnée plusieurs fois par d'autres entreprises depuis début 2023, j'ai reçu de nouvelles informations et critiques constructives que je n'avais jamais eu auparavant. Il y a une vraie maîtrise et approche client ! (et non, je n'ai pas été payée pour laisser cet avis!)\n\nMerci Jules et Romane pour votre accompagnement! Je suis ravie de partir sur un suivi avec vous suite à cette première expérience réussie!",
-   "reponse": "Un immense merci pour votre retour ! 😊 C'est un vrai plaisir de savoir que notre approche et notre accompagnement vous ont apporté satisfaction. Nous sommes ravis que vous vous sentiez en confiance avec nous – c'est exactement ce que nous cherchons à créer avec nos clients. Nous avons hâte de continuer cette collaboration avec vous !\n\nJules & Romane de Wapitix 🦌",
+   "reponse": "Un immense merci pour votre retour ! 😊 C'est un vrai plaisir de savoir que notre approche et notre accompagnement vous ont apporté satisfaction. Nous sommes ravis que vous vous sentiez en confiance avec nous – c'est exactement ce que nous cherchons à créer avec nos clients. Nous avons hâte de continuer cette collaboration avec vous !\n\nJules & Romane de Wapia 🦌",
    "titre": "",
    "date": "2025-03-11"
   },
@@ -129,7 +139,7 @@
    "auteur": "Thomas H.",
    "note": 5,
    "texte": "L'expertise de Jules sur la plateforme et les outils de développement Wixstudio nous ont permis de réaliser des sites efficaces rapidement. Merci à lui pour sa réactivité, son sérieux et sa disponibilité.",
-   "reponse": "Merci beaucoup Thomas pour ton retour.\nJe suis ravi que tu sois satisfait du résultat ! Travailler sur tes différents sites avec Wix Studio a été un vrai plaisir, autant sur la partie technique que créative.\nMerci pour ta confiance et ta collaboration toujours super agréable 😊\n\n— Jules, Wapitix 🦌",
+   "reponse": "Merci beaucoup Thomas pour ton retour.\nJe suis ravi que tu sois satisfait du résultat ! Travailler sur tes différents sites avec Wix Studio a été un vrai plaisir, autant sur la partie technique que créative.\nMerci pour ta confiance et ta collaboration toujours super agréable 😊\n\n— Jules, Wapia 🦌",
    "titre": "",
    "date": "2025-10-08"
   },
@@ -212,17 +222,7 @@
    "reponse": "Merci beaucoup à Doc'Phone Guyane de nous avoir confié son projet de refonte de site web boutique et son référencement naturel. L'équipe est ravie de vous savoir satisfait du travail sur votre projet web. À bientôt !",
    "titre": "",
    "date": "2022-04-08"
-  },
-  {
-   "id": "AbFvOqk5d4_K0rimaKqaSUOetfQSeekFpwmkfpSgb_2y90P39EJo1HSilsoG0unukTHkLxSZhRIamQ",
-   "source": "google",
-   "auteur": "Les Alpages du Soleil",
-   "note": 5,
-   "texte": "Merci beaucoup pour votre aide, votre accompagnement et votre professionnalisme  . un vrai plaisir de vous faire confiance et de vous avoir confié la réalisation de notre site.\nEncore grand Merci",
-   "reponse": "Merci beaucoup pour votre retour, nous avons été ravis de travailler sur la création de votre site 100% responsive. Au plaisir de collaborer à nouveau avec vous!",
-   "titre": "",
-   "date": "2023-12-29"
   }
  ],
- "maj": "2026-12-08"
+ "maj": "2026-12-11"
 }

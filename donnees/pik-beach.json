@@ -3,16 +3,16 @@
  "nom": "Villa Pik'Beach",
  "note": 4.8,
  "total": 66,
- "lienFiche": "https://www.google.com/maps/place/Pik'Beach/@48.5646557,2.5366948,17z/data=!3m1!4b1!4m6!3m5!1s0x47e5e5ae43d38ba3:0xbf902a9419c49c95!8m2!3d48.5646557!4d2.5366948!16s%2Fg%2F11s8v6tfv0?hl=fr&entry=ttu&g_ep=EgoyMDI2MTIwNi4wIKXMDSoASAFQAw%3D%3D",
- "lienAvis": "https://www.google.com/maps/place/Pik'Beach/@48.5646557,2.5366948,17z/data=!3m1!4b1!4m6!3m5!1s0x47e5e5ae43d38ba3:0xbf902a9419c49c95!8m2!3d48.5646557!4d2.5366948!16s%2Fg%2F11s8v6tfv0?hl=fr&entry=ttu&g_ep=EgoyMDI2MTIwNi4wIKXMDSoASAFQAw%3D%3D",
+ "lienFiche": "https://www.google.com/maps/place/Pik'Beach/@48.5646557,2.5366948,17z/data=!3m1!4b1!4m6!3m5!1s0x47e5e5ae43d38ba3:0xbf902a9419c49c95!8m2!3d48.5646557!4d2.5366948!16s%2Fg%2F11s8v6tfv0?hl=fr&entry=ttu&g_ep=EgoyMDI2MTIwOC4wIKXMDSoASAFQAw%3D%3D",
+ "lienAvis": "https://www.google.com/maps/place/Pik'Beach/@48.5646557,2.5366948,17z/data=!3m1!4b1!4m6!3m5!1s0x47e5e5ae43d38ba3:0xbf902a9419c49c95!8m2!3d48.5646557!4d2.5366948!16s%2Fg%2F11s8v6tfv0?hl=fr&entry=ttu&g_ep=EgoyMDI2MTIwOC4wIKXMDSoASAFQAw%3D%3D",
  "sources": [
   {
    "id": "google",
    "nom": "Google",
    "note": 4.8,
    "total": 66,
-   "lien": "https://www.google.com/maps/place/Pik'Beach/@48.5646557,2.5366948,17z/data=!3m1!4b1!4m6!3m5!1s0x47e5e5ae43d38ba3:0xbf902a9419c49c95!8m2!3d48.5646557!4d2.5366948!16s%2Fg%2F11s8v6tfv0?hl=fr&entry=ttu&g_ep=EgoyMDI2MTIwNi4wIKXMDSoASAFQAw%3D%3D",
-   "lienAvis": "https://www.google.com/maps/place/Pik'Beach/@48.5646557,2.5366948,17z/data=!3m1!4b1!4m6!3m5!1s0x47e5e5ae43d38ba3:0xbf902a9419c49c95!8m2!3d48.5646557!4d2.5366948!16s%2Fg%2F11s8v6tfv0?hl=fr&entry=ttu&g_ep=EgoyMDI2MTIwNi4wIKXMDSoASAFQAw%3D%3D"
+   "lien": "https://www.google.com/maps/place/Pik'Beach/@48.5646557,2.5366948,17z/data=!3m1!4b1!4m6!3m5!1s0x47e5e5ae43d38ba3:0xbf902a9419c49c95!8m2!3d48.5646557!4d2.5366948!16s%2Fg%2F11s8v6tfv0?hl=fr&entry=ttu&g_ep=EgoyMDI2MTIwOC4wIKXMDSoASAFQAw%3D%3D",
+   "lienAvis": "https://www.google.com/maps/place/Pik'Beach/@48.5646557,2.5366948,17z/data=!3m1!4b1!4m6!3m5!1s0x47e5e5ae43d38ba3:0xbf902a9419c49c95!8m2!3d48.5646557!4d2.5366948!16s%2Fg%2F11s8v6tfv0?hl=fr&entry=ttu&g_ep=EgoyMDI2MTIwOC4wIKXMDSoASAFQAw%3D%3D"
   }
  ],
  "affichage": {
@@ -230,5 +230,5 @@
    "date": "2024-11-05"
   }
  ],
- "maj": "2026-12-09"
+ "maj": "2026-12-11"
 }
