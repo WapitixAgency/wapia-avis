@@ -2,17 +2,17 @@
  "client": "gambas-royale",
  "nom": "Gambas Royale",
  "note": 4.3,
- "total": 1449,
- "lienFiche": "https://www.google.com/maps/place/Gambas+Royale/@47.0843741,-1.7999615,7z/data=!4m10!1m2!2m1!1sGambas+Royale!3m6!1s0x47fa964398900001:0xa045f02fcf9bdf0!8m2!3d47.0843741!4d2.4187885!15sCg1HYW1iYXMgUm95YWxlWg8iDWdhbWJhcyByb3lhbGWSARFidWZmZXRfcmVzdGF1cmFudJoBJENoZERTVWhOTUc5blMwVkpRMEZuU1VOdWVFeEhUMnQzUlJBQuABAPoBBAg8EEk!16s%2Fg%2F11j8ln2lwn?hl=fr&entry=ttu&g_ep=EgoyMDI2MTIwOC4wIKXMDSoASAFQAw%3D%3D",
- "lienAvis": "https://www.google.com/maps/place/Gambas+Royale/@47.0843741,-1.7999615,7z/data=!4m10!1m2!2m1!1sGambas+Royale!3m6!1s0x47fa964398900001:0xa045f02fcf9bdf0!8m2!3d47.0843741!4d2.4187885!15sCg1HYW1iYXMgUm95YWxlWg8iDWdhbWJhcyByb3lhbGWSARFidWZmZXRfcmVzdGF1cmFudJoBJENoZERTVWhOTUc5blMwVkpRMEZuU1VOdWVFeEhUMnQzUlJBQuABAPoBBAg8EEk!16s%2Fg%2F11j8ln2lwn?hl=fr&entry=ttu&g_ep=EgoyMDI2MTIwOC4wIKXMDSoASAFQAw%3D%3D",
+ "total": 1450,
+ "lienFiche": "https://www.google.com/maps/place/Gambas+Royale/@47.0843741,-1.7999615,7z/data=!4m10!1m2!2m1!1sGambas+Royale!3m6!1s0x47fa964398900001:0xa045f02fcf9bdf0!8m2!3d47.0843741!4d2.4187885!15sCg1HYW1iYXMgUm95YWxlWg8iDWdhbWJhcyByb3lhbGWSARFidWZmZXRfcmVzdGF1cmFudJoBJENoZERTVWhOTUc5blMwVkpRMEZuU1VOdWVFeEhUMnQzUlJBQuABAPoBBAg8EEk!16s%2Fg%2F11j8ln2lwn?hl=fr&entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+ "lienAvis": "https://www.google.com/maps/place/Gambas+Royale/@47.0843741,-1.7999615,7z/data=!4m10!1m2!2m1!1sGambas+Royale!3m6!1s0x47fa964398900001:0xa045f02fcf9bdf0!8m2!3d47.0843741!4d2.4187885!15sCg1HYW1iYXMgUm95YWxlWg8iDWdhbWJhcyByb3lhbGWSARFidWZmZXRfcmVzdGF1cmFudJoBJENoZERTVWhOTUc5blMwVkpRMEZuU1VOdWVFeEhUMnQzUlJBQuABAPoBBAg8EEk!16s%2Fg%2F11j8ln2lwn?hl=fr&entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D",
  "sources": [
   {
    "id": "google",
    "nom": "Google",
    "note": 4.3,
-   "total": 1449,
-   "lien": "https://www.google.com/maps/place/Gambas+Royale/@47.0843741,-1.7999615,7z/data=!4m10!1m2!2m1!1sGambas+Royale!3m6!1s0x47fa964398900001:0xa045f02fcf9bdf0!8m2!3d47.0843741!4d2.4187885!15sCg1HYW1iYXMgUm95YWxlWg8iDWdhbWJhcyByb3lhbGWSARFidWZmZXRfcmVzdGF1cmFudJoBJENoZERTVWhOTUc5blMwVkpRMEZuU1VOdWVFeEhUMnQzUlJBQuABAPoBBAg8EEk!16s%2Fg%2F11j8ln2lwn?hl=fr&entry=ttu&g_ep=EgoyMDI2MTIwOC4wIKXMDSoASAFQAw%3D%3D",
-   "lienAvis": "https://www.google.com/maps/place/Gambas+Royale/@47.0843741,-1.7999615,7z/data=!4m10!1m2!2m1!1sGambas+Royale!3m6!1s0x47fa964398900001:0xa045f02fcf9bdf0!8m2!3d47.0843741!4d2.4187885!15sCg1HYW1iYXMgUm95YWxlWg8iDWdhbWJhcyByb3lhbGWSARFidWZmZXRfcmVzdGF1cmFudJoBJENoZERTVWhOTUc5blMwVkpRMEZuU1VOdWVFeEhUMnQzUlJBQuABAPoBBAg8EEk!16s%2Fg%2F11j8ln2lwn?hl=fr&entry=ttu&g_ep=EgoyMDI2MTIwOC4wIKXMDSoASAFQAw%3D%3D"
+   "total": 1450,
+   "lien": "https://www.google.com/maps/place/Gambas+Royale/@47.0843741,-1.7999615,7z/data=!4m10!1m2!2m1!1sGambas+Royale!3m6!1s0x47fa964398900001:0xa045f02fcf9bdf0!8m2!3d47.0843741!4d2.4187885!15sCg1HYW1iYXMgUm95YWxlWg8iDWdhbWJhcyByb3lhbGWSARFidWZmZXRfcmVzdGF1cmFudJoBJENoZERTVWhOTUc5blMwVkpRMEZuU1VOdWVFeEhUMnQzUlJBQuABAPoBBAg8EEk!16s%2Fg%2F11j8ln2lwn?hl=fr&entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+   "lienAvis": "https://www.google.com/maps/place/Gambas+Royale/@47.0843741,-1.7999615,7z/data=!4m10!1m2!2m1!1sGambas+Royale!3m6!1s0x47fa964398900001:0xa045f02fcf9bdf0!8m2!3d47.0843741!4d2.4187885!15sCg1HYW1iYXMgUm95YWxlWg8iDWdhbWJhcyByb3lhbGWSARFidWZmZXRfcmVzdGF1cmFudJoBJENoZERTVWhOTUc5blMwVkpRMEZuU1VOdWVFeEhUMnQzUlJBQuABAPoBBAg8EEk!16s%2Fg%2F11j8ln2lwn?hl=fr&entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D"
   }
  ],
  "affichage": {
@@ -132,16 +132,6 @@
    "date": "2026-01-04"
   },
   {
-   "id": "ChZDSUhNMG9nS0VJQ0FnSUNPc2EyalJBEAE",
-   "source": "google",
-   "auteur": "Frazy",
-   "note": 5,
-   "texte": "Petit partage entre Amis (environ 60)\nTrès bien accueilli et le repas s'est bien déroulé",
-   "reponse": "",
-   "titre": "",
-   "date": "2026-01-04"
-  },
-  {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT25kR1JWZGZkbDlTV0RKU1lYcEZPRGx5V0RWUlgwRRAB",
    "source": "google",
    "auteur": "Cassandra P.",
@@ -230,7 +220,17 @@
    "reponse": "",
    "titre": "",
    "date": "2026-11-23"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT21KUVdua3RhSHBxVTFKR2RYcGFZamxpU2w5WlpVRRAB",
+   "source": "google",
+   "auteur": "Thierry B.",
+   "note": 5,
+   "texte": "Nous sommes venus le samedi 12 décembre, salle comble et malgré tout on nous a trouver une place en moins de cinq minutes. Les plats se vidant rapidement, une simple demande aux cuisiniers faisait que les plats étaient rendus disponible rapidement. Le personnel est agréable et disponible ce qui n'est pas le cas de tout les restaurants de ce type. Nous continuerons de venir!!!",
+   "reponse": "",
+   "titre": "",
+   "date": "2026-12-13"
   }
  ],
- "maj": "2026-12-11"
+ "maj": "2026-12-14"
 }
