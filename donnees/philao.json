@@ -3,16 +3,16 @@
  "nom": "Philao Boat Cruise",
  "note": 5,
  "total": 66,
- "lienFiche": "https://www.google.com/maps/place/Philao+boat+cruise/@-20.432462,57.7265667,16z/data=!3m1!4b1!4m6!3m5!1s0x217c8b52039f6a49:0xe5460fad416d0942!8m2!3d-20.432462!4d57.7265667!16s%2Fg%2F11s3vr2y5t?hl=fr&entry=ttu&g_ep=EgoyMDI2MTIxNS4wIKXMDSoASAFQAw%3D%3D",
- "lienAvis": "https://www.google.com/maps/place/Philao+boat+cruise/@-20.432462,57.7265667,16z/data=!3m1!4b1!4m6!3m5!1s0x217c8b52039f6a49:0xe5460fad416d0942!8m2!3d-20.432462!4d57.7265667!16s%2Fg%2F11s3vr2y5t?hl=fr&entry=ttu&g_ep=EgoyMDI2MTIxNS4wIKXMDSoASAFQAw%3D%3D",
+ "lienFiche": "https://www.google.com/maps/place/Philao+boat+cruise/@-20.432462,57.7265667,16z/data=!3m1!4b1!4m6!3m5!1s0x217c8b52039f6a49:0xe5460fad416d0942!8m2!3d-20.432462!4d57.7265667!16s%2Fg%2F11s3vr2y5t?hl=fr&entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+ "lienAvis": "https://www.google.com/maps/place/Philao+boat+cruise/@-20.432462,57.7265667,16z/data=!3m1!4b1!4m6!3m5!1s0x217c8b52039f6a49:0xe5460fad416d0942!8m2!3d-20.432462!4d57.7265667!16s%2Fg%2F11s3vr2y5t?hl=fr&entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
  "sources": [
   {
    "id": "google",
    "nom": "Google",
    "note": 5,
    "total": 66,
-   "lien": "https://www.google.com/maps/place/Philao+boat+cruise/@-20.432462,57.7265667,16z/data=!3m1!4b1!4m6!3m5!1s0x217c8b52039f6a49:0xe5460fad416d0942!8m2!3d-20.432462!4d57.7265667!16s%2Fg%2F11s3vr2y5t?hl=fr&entry=ttu&g_ep=EgoyMDI2MTIxNS4wIKXMDSoASAFQAw%3D%3D",
-   "lienAvis": "https://www.google.com/maps/place/Philao+boat+cruise/@-20.432462,57.7265667,16z/data=!3m1!4b1!4m6!3m5!1s0x217c8b52039f6a49:0xe5460fad416d0942!8m2!3d-20.432462!4d57.7265667!16s%2Fg%2F11s3vr2y5t?hl=fr&entry=ttu&g_ep=EgoyMDI2MTIxNS4wIKXMDSoASAFQAw%3D%3D"
+   "lien": "https://www.google.com/maps/place/Philao+boat+cruise/@-20.432462,57.7265667,16z/data=!3m1!4b1!4m6!3m5!1s0x217c8b52039f6a49:0xe5460fad416d0942!8m2!3d-20.432462!4d57.7265667!16s%2Fg%2F11s3vr2y5t?hl=fr&entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+   "lienAvis": "https://www.google.com/maps/place/Philao+boat+cruise/@-20.432462,57.7265667,16z/data=!3m1!4b1!4m6!3m5!1s0x217c8b52039f6a49:0xe5460fad416d0942!8m2!3d-20.432462!4d57.7265667!16s%2Fg%2F11s3vr2y5t?hl=fr&entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D"
   }
  ],
  "affichage": {
@@ -226,5 +226,5 @@
    "date": "2026-12-15"
   }
  ],
- "maj": "2026-12-18"
+ "maj": "2026-12-21"
 }
