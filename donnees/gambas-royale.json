@@ -2,7 +2,7 @@
  "client": "gambas-royale",
  "nom": "Gambas Royale",
  "note": 4.3,
- "total": 1451,
+ "total": 1454,
  "lienFiche": "https://www.google.com/maps/place/Gambas+Royale/@47.0843741,-1.7999615,7z/data=!4m10!1m2!2m1!1sGambas+Royale!3m6!1s0x47fa964398900001:0xa045f02fcf9bdf0!8m2!3d47.0843741!4d2.4187885!15sCg1HYW1iYXMgUm95YWxlWg8iDWdhbWJhcyByb3lhbGWSARFidWZmZXRfcmVzdGF1cmFudJoBJENoZERTVWhOTUc5blMwVkpRMEZuU1VOdWVFeEhUMnQzUlJBQuABAPoBBAg8EEk!16s%2Fg%2F11j8ln2lwn?hl=fr&entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
  "lienAvis": "https://www.google.com/maps/place/Gambas+Royale/@47.0843741,-1.7999615,7z/data=!4m10!1m2!2m1!1sGambas+Royale!3m6!1s0x47fa964398900001:0xa045f02fcf9bdf0!8m2!3d47.0843741!4d2.4187885!15sCg1HYW1iYXMgUm95YWxlWg8iDWdhbWJhcyByb3lhbGWSARFidWZmZXRfcmVzdGF1cmFudJoBJENoZERTVWhOTUc5blMwVkpRMEZuU1VOdWVFeEhUMnQzUlJBQuABAPoBBAg8EEk!16s%2Fg%2F11j8ln2lwn?hl=fr&entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
  "sources": [
@@ -10,7 +10,7 @@
    "id": "google",
    "nom": "Google",
    "note": 4.3,
-   "total": 1451,
+   "total": 1454,
    "lien": "https://www.google.com/maps/place/Gambas+Royale/@47.0843741,-1.7999615,7z/data=!4m10!1m2!2m1!1sGambas+Royale!3m6!1s0x47fa964398900001:0xa045f02fcf9bdf0!8m2!3d47.0843741!4d2.4187885!15sCg1HYW1iYXMgUm95YWxlWg8iDWdhbWJhcyByb3lhbGWSARFidWZmZXRfcmVzdGF1cmFudJoBJENoZERTVWhOTUc5blMwVkpRMEZuU1VOdWVFeEhUMnQzUlJBQuABAPoBBAg8EEk!16s%2Fg%2F11j8ln2lwn?hl=fr&entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
    "lienAvis": "https://www.google.com/maps/place/Gambas+Royale/@47.0843741,-1.7999615,7z/data=!4m10!1m2!2m1!1sGambas+Royale!3m6!1s0x47fa964398900001:0xa045f02fcf9bdf0!8m2!3d47.0843741!4d2.4187885!15sCg1HYW1iYXMgUm95YWxlWg8iDWdhbWJhcyByb3lhbGWSARFidWZmZXRfcmVzdGF1cmFudJoBJENoZERTVWhOTUc5blMwVkpRMEZuU1VOdWVFeEhUMnQzUlJBQuABAPoBBAg8EEk!16s%2Fg%2F11j8ln2lwn?hl=fr&entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D"
   }
@@ -172,16 +172,6 @@
    "date": "2025-11-04"
   },
   {
-   "id": "ChZDSUhNMG9nS0VJQ0FnSURQakpQekxnEAE",
-   "source": "google",
-   "auteur": "Jessica A.",
-   "note": 5,
-   "texte": "On y a mangé deux fois et franchement pas déçue, le personnel a était super avec notre bébé puis de la part de Monsieur ( Est-ce que pour le 11 juillet 2026 vous êtes d'accord pour une réservation de 20 personnes pour un mariage vu que vous avez le karaoké ?)",
-   "reponse": "",
-   "titre": "",
-   "date": "2025-11-04"
-  },
-  {
    "id": "ChdDSUhNMG9nS0VJQ0FnSUNQZ1BPRGtnRRAB",
    "source": "google",
    "auteur": "Elise B.",
@@ -230,7 +220,17 @@
    "reponse": "",
    "titre": "",
    "date": "2026-12-13"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25KS2NYbDNOMWgwTjFsd1RqVkRXbWhSVGpOS2NuYxAB",
+   "source": "google",
+   "auteur": "Geoffrey C.",
+   "note": 5,
+   "texte": "Très bon accueil.  Buffet à volonté complet et de bonne qualité. Personnel très sympathique. Nous reviendrons avec plaisir.  Merci pour les 2 cafés !",
+   "reponse": "",
+   "titre": "",
+   "date": "2026-12-27"
   }
  ],
- "maj": "2026-12-21"
+ "maj": "2026-12-28"
 }
